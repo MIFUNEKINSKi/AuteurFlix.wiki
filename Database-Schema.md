@@ -1,0 +1,29 @@
+1. Hosting on Heroku (.5 day)
+
+2. Splash/Authentication (2 days)
+Sign up for an account or sign in as a demo user before navigating to the movie selection page. (CREATE)
+If already signed in, users will be taken directly to the movie selection page.
+Have the option to sign out. (DELETE)
+Error if invalid credentials
+
+3. Profiles (2 days)
+Select the profile. (READ)
+Create a profile and set an avatar. (CREATE)
+Profiles can be edited or deleted. (UPDATE, DELETE)
+
+4. Browse and Play Videos (4 days)
+See available titles organized by auteur genre(READ)
+Hover over a thumbnail and autoplay a short clip. (READ)
+Upon clicking play will be redirected to the full video. (READ)
+Pause, return to the browse page, adjust volume, and see the total / elapsed time of the video.
+
+5. MyList (2 days)
+Able to save to MyList for each distinct user (READ)
+Will be able to add movies directly from the browse page. (CREATE)
+Users will be able to remove movies from their list from either the browse or MyList pages. (DELETE)
+
+6. Search (2 days)
+Users will be able to search for movies by title.
+Available titles that match the search will be displayed on the page, with non-matching titles disappearing.
+
+7. Production README(1 day)
