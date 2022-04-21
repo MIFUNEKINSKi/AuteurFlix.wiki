@@ -2,3 +2,4 @@
 
 
 * [MVP List](https://github.com/MIFUNEKINSKi/AuteurFlix/wiki/MVP-List)
+* [Database Schema](https://github.com/MIFUNEKINSKi/AuteurFlix/wiki/Database-Schema)
