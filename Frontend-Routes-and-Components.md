@@ -22,7 +22,7 @@
 
 * `/browse/:decade`
   * `NavBar`
-  * `decade index`
+  * `Decade Index`
   * `Footer`
   
 * `/password`
