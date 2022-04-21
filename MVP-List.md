@@ -15,15 +15,15 @@
 * See available titles organized by auteur genre(READ)
 * Hover over a thumbnail and autoplay a short clip. (READ)
 * Upon clicking play will be redirected to the full video. (READ)
-* Pause, return to the browse page, adjust volume, and see the total / elapsed time of the video.
+* Be able to pause, adjust volume, and see the total and elapsed time of the video.
 
-**5. MyList (2 days)**
-* Able to save to MyList for each distinct user (READ)
+**5. BestOfList (2 days)**
+* Able to save to BestOfList for each distinct user (READ)
 * Will be able to add movies directly from the browse page. (CREATE)
-* Users will be able to remove movies from their list from either the browse or MyList pages. (DELETE)
+* Will be able to remove movies from their list from either the main or BestOfList pages. (DELETE)
 
-**6. Search (2 days)**
+**6. Search (3 days)**
 * Users will be able to search for movies by title.
 * Available titles that match the search will be displayed on the page, with non-matching titles disappearing.
-
+* Users will be able to search for movies by decade.
 **7. Production README(1 day)**
