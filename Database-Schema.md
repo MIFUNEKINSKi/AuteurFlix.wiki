@@ -41,4 +41,4 @@
 |------------------|-----------|--------------------------------|
 | `id`             | integer   | not null, primary key          |
 | `profile_id`     | integer   | not null, indexed, foreign key |
-| `movie_id`       | integer   | not null, indexed, foreign key |
+| `auteur_flix_id  | integer   | not null, indexed, foreign key |
