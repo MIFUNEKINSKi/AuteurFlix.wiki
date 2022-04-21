@@ -1,4 +1,6 @@
-# Welcome to the AuteurFlix wiki! AuteurFlix is a full-stack clone of Netflix using Rails and React-Redux.  It contains all the functionality of Netflix but with actual good movies!  It's the best of both worlds.  A user is able to sign in, watch Auteur films, add them to their list, and sign out. 
+# Welcome to the AuteurFlix wiki! 
+
+## AuteurFlix is a full-stack clone of Netflix using Rails and React-Redux.  It contains all the functionality of Netflix but with actual good movies!  It's the best of both worlds.  A user is able to sign in, watch Auteur films, add them to their list, and sign out. 
 
 
 * [MVP List](https://github.com/MIFUNEKINSKi/AuteurFlix/wiki/MVP-List)
