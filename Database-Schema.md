@@ -35,7 +35,7 @@
 | `profile_name`          | string    | not null                   |
 
 
-`auteur_list`
+`my_auteur_list`
 
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
