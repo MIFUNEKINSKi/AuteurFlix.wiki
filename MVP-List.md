@@ -31,4 +31,4 @@
 **7. Production README(1 day)**
 
 **BONUS MVPS**
-* Account payment 
+* An account payment Demo
