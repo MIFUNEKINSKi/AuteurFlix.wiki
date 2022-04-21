@@ -1,4 +1,3 @@
-# AuteurFlix is a full-stack clone of Netflix using Rails and React-Redux.  It contains all the functionality of Netflix but with actual good movies!  It's the best of both worlds.  
 
 **1. Hosting on Heroku (.5 day)**
 
