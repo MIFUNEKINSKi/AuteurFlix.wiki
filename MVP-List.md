@@ -1,7 +1,9 @@
+# AuteurFlix is a full-stack clone of Netflix using Rails and React-Redux.  It contains all the functionality of Netflix but with actual good movies!  It's the best of both worlds.  
+
 **1. Hosting on Heroku (.5 day)**
 
 **2. Splash/Authentication (2 days)**
-* Sign up for an account or sign in as a demo user before navigating to the movie selection page. (CREATE)
+* Sign up for an account, log in, or use the Demo mode to view the movie selection page. (CREATE)
 * If already signed in, users will be taken directly to the movie selection page.
 * Have the option to sign out. (DELETE)
 * Error if invalid credentials
@@ -10,6 +12,7 @@
 * Select the profile. (READ)
 * Create a profile and set an avatar. (CREATE)
 * Profiles can be edited or deleted. (UPDATE, DELETE)
+* Modal from browse screen to switch profile 
 
 **4. Browse and Play Videos (4 days)**
 * See available titles organized by auteur genre(READ)
@@ -27,3 +30,6 @@
 * Available titles that match the search will be displayed on the page, with non-matching titles disappearing.
 * Users will be able to search for movies by decade.
 **7. Production README(1 day)**
+
+**BONUS MVPS**
+* Account payment 
