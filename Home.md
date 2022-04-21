@@ -6,4 +6,5 @@
 * [MVP List](https://github.com/MIFUNEKINSKi/AuteurFlix/wiki/MVP-List)
 * [Database Schema](https://github.com/MIFUNEKINSKi/AuteurFlix/wiki/Database-Schema)
 * [Sample State](https://github.com/MIFUNEKINSKi/AuteurFlix/wiki/Sample-State)
-* [Frontend Routes and Components](https://github.com/MIFUNEKINSKi/AuteurFlix/wiki/Frontend-Routes-and-Components)
+* [Frontend Routes and Components](https://github.com/MIFUNEKINSKi/AuteurFlix/wiki/Frontend-Routes-and-Components)* 
+* [Backend Routes](https://github.com/MIFUNEKINSKi/AuteurFlix/wiki/Backend-Routes)
