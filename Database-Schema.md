@@ -45,3 +45,5 @@
 | `id`             | integer   | not null, primary key          |
 | `profile_id`     | integer   | not null, indexed, foreign key |
 | `auteur_flix_id` | integer   | not null, indexed, foreign key |
+- index on '[:auteur_flix_id, :profile_id], unique: true'
+
