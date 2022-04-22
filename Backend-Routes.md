@@ -8,15 +8,17 @@
 
 * `GET /api/users/:id` - info for specific user
 * `POST /api/users` - sign up
+* `DELETE /api/users/:id` - delete a user
+
 
 ## `session`
 
 * `POST /api/session` - sign in
 * `DELETE /api/session` - sign out
 
-## `auteur-flix`
+## `auteur_flix`
 
-* `GET /api/auteur-flix/:id` - returns an auteur-flix
+* `GET /api/auteur_flix/:id` - returns an auteur_flix
 
 ## `profiles`
 
@@ -30,6 +32,6 @@
 ## `my_auteur_list`
 
 * `POST /api/my_auteur_list ` - adds an auteur_flix to the list
-* `DELETE /api/my_auteur_list/:id` - removes an auteur-flix from the list 
+* `DELETE /api/my_auteur_list/:id` - removes an auteur_flix from the list 
 
 
