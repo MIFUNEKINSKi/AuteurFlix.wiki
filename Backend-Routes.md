@@ -19,6 +19,7 @@
 ## `auteur_flix`
 
 * `GET /api/auteur_flix/:id` - returns an auteur_flix
+* `GET /api/auteur_flix/search` - custom route for string auteur_flix query
 
 ## `profiles`
 
