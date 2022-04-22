@@ -34,7 +34,5 @@
     * `Auteur Flix Preview`
   * `Footer`
 
-  * `/search?q=:searchQueryString`
-    * `NavBar`
-    * `Footer`
+
   
