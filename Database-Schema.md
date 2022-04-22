@@ -24,7 +24,9 @@
 | `director`        | string    | not null                                  |
 | `description`     | text      | not null                                  |
 | `year`            | integer   | not null                                  |
-| `decade`          | integer   | not null                                  |
+| `categorie`       | string    | not null                                  |
+| `created_at`      | datetime  | not null                                  |
+| `updated_at`      | datetime  | not null                                  |
 
 `profile`
 
