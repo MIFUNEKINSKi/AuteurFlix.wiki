@@ -6,7 +6,7 @@
 
 ## `users`
 
-* `GET /api/users/:id` 
+* `GET /api/users/:id` - info for specific user
 * `POST /api/users` - sign up
 
 ## `session`
