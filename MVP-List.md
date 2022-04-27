@@ -33,3 +33,4 @@
 
 **BONUS MVPS**
 * An account payment Demo
+* Change language button to splash 
