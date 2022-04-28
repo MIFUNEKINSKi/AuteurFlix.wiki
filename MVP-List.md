@@ -4,7 +4,7 @@
 **2. Splash/Authentication (2 days)**
 * Sign up for an account, log in, or use the Demo mode to view the movie selection page. (CREATE)
 * If already signed in, users will be taken directly to the browse page.
-* Option to sign out. (DELETE)
+* Option to sign out. Once profile is selected (DELETE)
 * Error if invalid credentials
 
 **3. Profiles (2 days)**
